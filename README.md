@@ -72,5 +72,3 @@ The charts are on the `Dashboard` sheet, with their source summaries on `Analysi
 - **Calculated_Data:** original columns plus all derived columns, formatted as an Excel table.
 - **Analysis:** chart-source summary tables, including customer, product, city, coupon, and month/gender summaries.
 
-## Recalculation / refresh
-The workbook contains calculated result values rather than live Excel formulas in every derived cell, so the displayed answers are immediately available without requiring formula recalculation. If source rows are edited or appended, recalculate the derived columns and summary tables using the logic above before relying on the dashboard.
